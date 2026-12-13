@@ -42,16 +42,16 @@ Un boot qui marche et que je n'avais pas prédit ne compte pas comme un jalon at
 
 Relevé par Claude, à re-vérifier moi-même avant de m'en servir.
 
-| Outil | État |
-|---|---|
-| `git` | présent (`/mingw64/bin/git`) |
-| `python` 3.12 | présent |
+| Outil                                                                      | État                                                       |
+| -------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| `git`                                                                      | présent (`/mingw64/bin/git`)                               |
+| `python` 3.12                                                              | présent                                                    |
 | LLVM 23.1.3 — `clang`, `ld.lld`, `llvm-objcopy`, `llvm-objdump`, `llvm-ar` | présents dans `D:\Dev\llvm-mingw\bin`, **absents du PATH** |
-| assembleur dédié | absent |
-| émulateur machine | absent |
-| débogueur | absent |
-| `make` | absent |
-| `wsl` | présent |
+| assembleur dédié                                                           | absent                                                     |
+| émulateur machine                                                          | absent                                                     |
+| débogueur                                                                  | absent                                                     |
+| `make`                                                                     | absent                                                     |
+| `wsl`                                                                      | présent                                                    |
 
 ---
 
